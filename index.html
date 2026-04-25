@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bipladip Saha — Developer Portfolio</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;800&family=Plus+Jakarta+Sans:wght@400;600&family=Playfair+Display:ital,wght@0,900;1,900&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>tailwind.config = { theme: { extend: { colors: { brand: "#2D4030", accent: "#ffa454", bg: "#fcf9f8", muted: "#86868B" }, fontFamily: { display: ["Epilogue"], body: ["Plus Jakarta Sans"], serif: ["Playfair Display", "serif"] } } } }</script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 48
+    }
+
+    .hero-shadow {
+      text-shadow: 4px 4px 0px #ffa454
+    }
+
+    .card-brutal {
+      box-shadow: 8px 8px 0px 0px #2D4030
+    }
+
+    .card-brutal-sm {
+      box-shadow: 6px 6px 0px 0px #2D4030
+    }
+
+    .card-brutal-accent {
+      box-shadow: 16px 16px 0px 0px #ffa454
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0)
+      }
+
+      50% {
+        transform: translateY(-10px)
+      }
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px)
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0)
+      }
+    }
+
+    @keyframes slideLeft {
+      from {
+        opacity: 0;
+        transform: translateX(60px)
+      }
+
+      to {
+        opacity: 1;
+        transform: translateX(0)
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0
+      }
+
+      to {
+        opacity: 1
+      }
+    }
+
+    .animate-float {
+      animation: float 3s ease-in-out infinite
+    }
+
+    .anim-up {
+      opacity: 0;
+      animation: slideUp .7s ease forwards
+    }
+
+    .anim-left {
+      opacity: 0;
+      animation: slideLeft .7s ease forwards
+    }
+
+    .anim-fade {
+      opacity: 0;
+      animation: fadeIn .8s ease forwards
+    }
+
+    .delay-1 {
+      animation-delay: .15s
+    }
+
+    .delay-2 {
+      animation-delay: .3s
+    }
+
+    .delay-3 {
+      animation-delay: .45s
+    }
+
+    .delay-4 {
+      animation-delay: .6s
+    }
+
+    .delay-5 {
+      animation-delay: .75s
+    }
+
+    .delay-6 {
+      animation-delay: .9s
+    }
+  </style>
+</head>
+
+<body class="bg-bg text-gray-900 font-body selection:bg-accent selection:text-brand overflow-x-hidden">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-stone-50/90 backdrop-blur-md border-b-4 border-brand card-brutal">
+    <div class="flex justify-between items-center px-6 md:px-8 py-5">
+      <h1 class="font-serif text-2xl md:text-3xl font-black text-brand italic uppercase tracking-tight">BIPLADIP</h1>
+      <nav class="hidden md:flex gap-8">
+        <a href="#about"
+          class="text-brand font-bold font-serif uppercase tracking-tight hover:text-accent transition-colors">About</a>
+        <a href="#projects"
+          class="text-brand font-bold font-serif uppercase tracking-tight hover:text-accent transition-colors">Projects</a>
+        <a href="#skills"
+          class="text-brand font-bold font-serif uppercase tracking-tight hover:text-accent transition-colors">Skills</a>
+        <a href="#contact"
+          class="text-brand font-bold font-serif uppercase tracking-tight hover:text-accent transition-colors">Contact</a>
+      </nav>
+      <a href="#contact"
+        class="bg-brand text-stone-50 px-5 py-2 rounded-full font-serif font-black tracking-widest uppercase text-sm hover:scale-105 active:scale-95 transition-all">HIRE
+        ME</a>
+    </div>
+  </header>
+
+  <main class="max-w-screen-xl mx-auto px-5 md:px-12">
+
+    <!-- Hero -->
+    <section class="min-h-[90vh] flex flex-col justify-center relative pt-20 pb-32">
+      <div class="relative z-10 flex flex-col md:flex-row items-start gap-0">
+        <!-- Left: Text Content -->
+        <div class="w-full md:w-1/2 anim-up pr-0 md:pr-8 pt-8">
+          <h2 class="font-serif text-[52px] md:text-[80px] leading-[1.05] text-brand font-black italic">Hello,<br/>I'm Bipladip !</h2>
+          <p class="mt-8 text-gray-600 text-base md:text-lg leading-relaxed max-w-md">I am a B.Tech CSE (AI & ML) student with strong foundational knowledge in software development and embedded systems. Proficient in Python, Java, and JavaScript with a passion for IoT and machine learning.</p>
+          <div class="mt-8 flex items-center gap-3 bg-stone-100 rounded-full px-5 py-3 w-fit hover:bg-stone-200 transition-colors">
+            <span class="material-symbols-outlined text-xl text-brand">search</span>
+            <a href="https://www.linkedin.com/in/bipladip-saha/" target="_blank" class="text-brand font-semibold text-sm">linkedin.com/in/bipladip-saha</a>
+          </div>
+        </div>
+        <!-- Right: Photo Card -->
+        <div class="w-full md:w-5/12 lg:w-4/12 relative anim-left delay-2 mt-10 md:mt-0 mx-auto md:ml-auto md:mr-0">
+          <div class="bg-brand rounded-3xl overflow-hidden relative">
+            <!-- Photo -->
+            <img src="pro.png" alt="Bipladip Saha" class="w-full h-auto border-b-8 border-brand" />
+            <!-- Floating badges -->
+            <div class="absolute top-[200px] -left-6 bg-accent text-brand px-5 py-2 rounded-full font-bold text-sm shadow-lg hover:scale-105 transition-transform whitespace-nowrap">
+              B.Tech CSE (AI & ML)
+            </div>
+            <div class="absolute top-[280px] -right-4 bg-accent text-brand px-5 py-2 rounded-full font-bold text-sm shadow-lg hover:scale-105 transition-transform">
+              Kolkata, India
+            </div>
+            <!-- Contact Info inside card -->
+            <div class="p-8 pt-6">
+              <h3 class="font-serif text-3xl font-black text-stone-50 italic mb-5">Contact</h3>
+              <div class="space-y-3">
+                <div class="flex items-center gap-3">
+                  <span class="material-symbols-outlined text-accent text-lg">location_on</span>
+                  <span class="text-stone-200 text-sm font-medium">Kolkata, West Bengal</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <span class="material-symbols-outlined text-accent text-lg">mail</span>
+                  <a href="mailto:bipladip555@gmail.com" class="text-stone-200 text-sm font-medium hover:text-accent transition-colors">bipladip555@gmail.com</a>
+                </div>
+                <div class="flex items-center gap-3">
+                  <span class="material-symbols-outlined text-accent text-lg">code</span>
+                  <a href="https://github.com/bipladipsaha" target="_blank" class="text-stone-200 text-sm font-medium hover:text-accent transition-colors">github.com/bipladipsaha</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Floating star icon -->
+          <div class="absolute -bottom-5 -left-5 bg-accent p-4 rounded-full shadow-lg hover:rotate-12 transition-transform animate-float">
+            <span class="material-symbols-outlined text-3xl text-brand">star</span>
+          </div>
+        </div>
+      </div>
+      <!-- Scroll indicator -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 anim-fade delay-5">
+        <span class="text-brand tracking-widest uppercase text-xs font-bold">Scroll</span>
+        <div class="w-5 h-9 border-[3px] border-brand rounded-full flex justify-center p-1">
+          <div class="w-1 h-2 bg-brand rounded-full animate-bounce"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-20 flex flex-col md:flex-row gap-12 items-center">
+      <div class="w-full md:w-2/5">
+        <div
+          class="bg-brand p-10 rounded-3xl -rotate-2 hover:rotate-0 transition-transform duration-500 card-brutal-accent">
+          <h3 class="font-display text-4xl font-extrabold text-accent mb-4">Hello!</h3>
+          <p class="text-stone-200 text-lg leading-relaxed">I'm <strong class="text-white">Bipladip Saha</strong>, a
+            B.Tech CSE (AI & ML) student at the <strong class="text-accent">Institute of Engineering and Management,
+              Kolkata</strong>. Proficient in Python, Java, and JavaScript with a passion for IoT, embedded systems, and
+            machine learning.</p>
+          <p class="text-stone-300 mt-4 text-sm">CGPA: <strong class="text-accent">8.8 / 10.0</strong> (3rd Semester)
+          </p>
+        </div>
+      </div>
+      <div class="w-full md:w-3/5 grid grid-cols-2 gap-6">
+        <div class="p-7 border-l-[6px] border-accent bg-stone-50 rounded-xl hover:shadow-lg transition-shadow">
+          <span class="font-display text-4xl font-extrabold text-brand">10+</span>
+          <p class="text-muted uppercase text-xs tracking-widest mt-1 font-bold">Projects Built</p>
+        </div>
+
+        <div class="p-7 border-l-[6px] border-brand bg-stone-50 rounded-xl hover:shadow-lg transition-shadow">
+          <span class="font-display text-4xl font-extrabold text-brand">2nd</span>
+          <p class="text-muted uppercase text-xs tracking-widest mt-1 font-bold">Runner-Up DoubleSlash 4.0</p>
+        </div>
+        <div class="p-7 border-l-[6px] border-accent bg-stone-50 rounded-xl hover:shadow-lg transition-shadow">
+          <span class="font-display text-4xl font-extrabold text-brand">8.8</span>
+          <p class="text-muted uppercase text-xs tracking-widest mt-1 font-bold">CGPA / 10.0</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section class="py-20">
+      <div class="flex items-end mb-12 gap-4">
+        <h2 class="font-display text-5xl md:text-6xl font-extrabold text-brand uppercase">History</h2>
+        <div class="h-1 flex-grow bg-brand/10 mb-3 hidden md:block"></div>
+      </div>
+      <div class="grid md:grid-cols-12 gap-8">
+        <div class="md:col-span-8">
+          <div
+            class="bg-white p-8 md:p-10 rounded-[32px] border-2 border-stone-200 hover:card-brutal transition-all mb-8">
+            <div class="flex flex-wrap justify-between items-start mb-4 gap-3">
+              <div><span class="text-accent font-bold uppercase tracking-widest text-xs">Research Lab Member</span>
+                <h4 class="font-display text-2xl font-extrabold text-brand mt-1">IDECLAB — University of Engineering &
+                  Management</h4>
+              </div>
+              <span class="text-muted bg-stone-100 px-4 py-1.5 rounded-full text-xs font-bold">2025 — 2026</span>
+            </div>
+            <ul class="text-muted text-sm space-y-2 mt-4 list-disc list-inside">
+              <li>Developed structured inventory management app for real-time data handling & stock optimization</li>
+              <li>Integrated database systems for efficient storage, retrieval & update of inventory records</li>
+              <li>Designed backend workflows to improve operational efficiency & reduce manual tracking errors</li>
+              <li>Applied problem-solving and debugging techniques to enhance system reliability</li>
+            </ul>
+          </div>
+        </div>
+        <div class="md:col-span-4 bg-brand p-8 md:p-10 rounded-[32px] text-white">
+          <div class="flex items-center gap-3 mb-8"><span
+              class="material-symbols-outlined text-3xl text-accent">school</span>
+            <h3 class="font-display text-2xl font-extrabold">Education</h3>
+          </div>
+          <div class="relative pl-7 border-l-2 border-accent">
+            <div class="absolute -left-[7px] top-0 w-3.5 h-3.5 bg-accent rounded-full"></div>
+            <span class="text-accent uppercase tracking-widest text-xs font-bold">B.Tech CSE (AI & ML)</span>
+            <p class="font-bold text-lg mt-1">Institute of Engineering & Management</p>
+            <p class="text-stone-400 text-sm">Kolkata • 2024 — 2028</p>
+          </div>
+          <div class="mt-12 p-5 bg-white/10 rounded-xl">
+            <p class="italic text-stone-300 text-sm">"Eager to apply technical knowledge in building efficient,
+              scalable, and intelligent systems."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-20">
+      <div class="flex items-end mb-12 gap-4">
+        <h2 class="font-display text-5xl md:text-6xl font-extrabold text-brand uppercase">Projects</h2>
+        <div class="h-1 flex-grow bg-brand/10 mb-3 hidden md:block"></div>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div
+          class="bg-white rounded-[28px] border-2 border-stone-200 overflow-hidden hover:card-brutal transition-all group">
+          <div class="h-48 bg-gradient-to-br from-emerald-600 to-teal-400 flex items-center justify-center"><span
+              class="material-symbols-outlined text-6xl text-white/80 group-hover:scale-110 transition-transform">sensors</span>
+          </div>
+          <div class="p-7">
+            <h4 class="font-display text-xl font-extrabold text-brand mb-2">IoT Monitoring & Alert System</h4>
+            <p class="text-muted text-sm mb-4">Real-time IoT system for live location tracking and motion detection
+              using ESP32, GPS, accelerometer, GSM & Firebase.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="text-[10px] px-3 py-1 bg-brand text-white rounded-full font-bold uppercase">ESP32</span>
+              <span class="text-[10px] px-3 py-1 bg-brand text-white rounded-full font-bold uppercase">Firebase</span>
+              <span class="text-[10px] px-3 py-1 bg-brand text-white rounded-full font-bold uppercase">GSM</span>
+            </div>
+            <a href="https://github.com/bipladipsaha"
+              class="text-accent font-bold text-sm uppercase tracking-wider hover:underline">View Code →</a>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-[28px] border-2 border-stone-200 overflow-hidden hover:card-brutal transition-all group">
+          <div class="h-48 bg-gradient-to-br from-violet-600 to-purple-400 flex items-center justify-center"><span
+              class="material-symbols-outlined text-6xl text-white/80 group-hover:scale-110 transition-transform">sign_language</span>
+          </div>
+          <div class="p-7">
+            <h4 class="font-display text-xl font-extrabold text-brand mb-2">Sign Language to Voice Converter</h4>
+            <p class="text-muted text-sm mb-4">Real-time sign language recognition using Raspberry Pi, OpenCV &
+              MediaPipe with Text-to-Speech output for communication.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="text-[10px] px-3 py-1 bg-brand text-white rounded-full font-bold uppercase">Python</span>
+              <span class="text-[10px] px-3 py-1 bg-brand text-white rounded-full font-bold uppercase">OpenCV</span>
+              <span class="text-[10px] px-3 py-1 bg-brand text-white rounded-full font-bold uppercase">MediaPipe</span>
+            </div>
+            <a href="https://github.com/bipladipsaha"
+              class="text-accent font-bold text-sm uppercase tracking-wider hover:underline">View Code →</a>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-[28px] border-2 border-stone-200 overflow-hidden hover:card-brutal transition-all group">
+          <div class="h-48 bg-gradient-to-br from-amber-500 to-orange-400 flex items-center justify-center"><span
+              class="material-symbols-outlined text-6xl text-white/80 group-hover:scale-110 transition-transform">inventory_2</span>
+          </div>
+          <div class="p-7">
+            <h4 class="font-display text-xl font-extrabold text-brand mb-2">Smart Inventory Management</h4>
+            <p class="text-muted text-sm mb-4">Structured inventory system with database integration for real-time
+              product updates, stock validation & automated alerts.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="text-[10px] px-3 py-1 bg-brand text-white rounded-full font-bold uppercase">Python</span>
+              <span class="text-[10px] px-3 py-1 bg-brand text-white rounded-full font-bold uppercase">MongoDB</span>
+              <span class="text-[10px] px-3 py-1 bg-brand text-white rounded-full font-bold uppercase">Database</span>
+            </div>
+            <a href="https://github.com/bipladipsaha"
+              class="text-accent font-bold text-sm uppercase tracking-wider hover:underline">View Code →</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills"
+      class="py-20 bg-stone-50 rounded-[48px] px-8 md:px-12 border-4 border-brand card-brutal-accent mb-20">
+      <div class="text-center mb-12">
+        <h2 class="font-display text-5xl font-extrabold text-brand uppercase">Skills</h2>
+        <p class="text-muted tracking-widest mt-2 uppercase text-xs font-bold">Technologies & Tools</p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-3 max-w-3xl mx-auto">
+        <span
+          class="px-6 py-3 bg-brand text-white rounded-full font-bold uppercase text-sm hover:scale-105 transition-transform">Python</span>
+        <span
+          class="px-6 py-3 bg-brand text-white rounded-full font-bold uppercase text-sm hover:scale-105 transition-transform">Java</span>
+        <span
+          class="px-6 py-3 bg-brand text-white rounded-full font-bold uppercase text-sm hover:scale-105 transition-transform">C</span>
+        <span
+          class="px-6 py-3 bg-brand text-white rounded-full font-bold uppercase text-sm hover:scale-105 transition-transform">JavaScript</span>
+        <span
+          class="px-6 py-3 bg-brand text-white rounded-full font-bold uppercase text-sm hover:scale-105 transition-transform">HTML
+          / CSS</span>
+        <span
+          class="px-6 py-3 bg-accent text-brand rounded-full font-bold uppercase text-sm hover:scale-105 transition-transform">Firebase</span>
+        <span
+          class="px-6 py-3 bg-accent text-brand rounded-full font-bold uppercase text-sm hover:scale-105 transition-transform">MongoDB</span>
+        <span
+          class="px-6 py-3 bg-accent text-brand rounded-full font-bold uppercase text-sm hover:scale-105 transition-transform">Git</span>
+        <span
+          class="px-6 py-3 bg-accent text-brand rounded-full font-bold uppercase text-sm hover:scale-105 transition-transform">Scikit-learn</span>
+        <span
+          class="px-6 py-3 bg-accent text-brand rounded-full font-bold uppercase text-sm hover:scale-105 transition-transform">Google
+          Colab</span>
+        <span
+          class="px-6 py-3 bg-stone-200 text-brand rounded-full font-bold uppercase text-sm hover:scale-105 transition-transform">DSA</span>
+        <span
+          class="px-6 py-3 bg-stone-200 text-brand rounded-full font-bold uppercase text-sm hover:scale-105 transition-transform">OOP</span>
+        <span
+          class="px-6 py-3 bg-stone-200 text-brand rounded-full font-bold uppercase text-sm hover:scale-105 transition-transform">OpenCV</span>
+        <span
+          class="px-6 py-3 bg-stone-200 text-brand rounded-full font-bold uppercase text-sm hover:scale-105 transition-transform">MediaPipe</span>
+      </div>
+      <div class="mt-16 grid md:grid-cols-3 gap-8 text-center">
+        <div class="p-6">
+          <div class="w-14 h-14 bg-accent rounded-full flex items-center justify-center mx-auto mb-4"><span
+              class="material-symbols-outlined text-2xl text-brand">memory</span></div>
+          <h5 class="font-display text-xl font-extrabold text-brand mb-1">IoT & Embedded</h5>
+          <p class="text-muted text-sm">ESP32, sensors, GSM modules & real-time data pipelines</p>
+        </div>
+        <div class="p-6">
+          <div class="w-14 h-14 bg-accent rounded-full flex items-center justify-center mx-auto mb-4"><span
+              class="material-symbols-outlined text-2xl text-brand">psychology</span></div>
+          <h5 class="font-display text-xl font-extrabold text-brand mb-1">Machine Learning</h5>
+          <p class="text-muted text-sm">Scikit-learn, data preprocessing, model training & evaluation</p>
+        </div>
+        <div class="p-6">
+          <div class="w-14 h-14 bg-accent rounded-full flex items-center justify-center mx-auto mb-4"><span
+              class="material-symbols-outlined text-2xl text-brand">code</span></div>
+          <h5 class="font-display text-xl font-extrabold text-brand mb-1">Full-Stack Dev</h5>
+          <p class="text-muted text-sm">Python, JavaScript, databases, backend logic & API design</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="py-16">
+      <h2 class="font-display text-5xl font-extrabold text-brand uppercase mb-10">Achievements</h2>
+      <div class="grid grid-cols-1 md:max-w-2xl mx-auto gap-8">
+        <div class="bg-accent/20 border-2 border-accent p-8 rounded-[28px] hover:card-brutal-sm transition-all">
+          <span class="material-symbols-outlined text-4xl text-accent mb-3">emoji_events</span>
+          <h4 class="font-display text-xl font-extrabold text-brand">2nd Runner-Up — DoubleSlash 4.0</h4>
+          <p class="text-muted text-sm mt-2">36-hour hackathon organized by IEEE Jadavpur University Student Branch.
+            Recognized for developing an innovative and technically viable solution.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 mb-12">
+      <div class="bg-brand rounded-[40px] p-10 md:p-16 card-brutal-accent text-center">
+        <h2 class="font-serif text-5xl md:text-7xl font-black text-accent italic">Let's Connect!</h2>
+        <p class="text-stone-300 mt-4 text-lg max-w-lg mx-auto">Open to internships, collaborations, hackathons, and
+          exciting projects. Let's build something impactful together.</p>
+        <div class="mt-10 flex flex-wrap justify-center gap-4">
+          <a href="mailto:bipladip555@gmail.com"
+            class="bg-accent text-brand px-8 py-3 rounded-full font-bold uppercase tracking-wider hover:scale-105 transition-transform">Email
+            Me</a>
+          <a href="https://github.com/bipladipsaha" target="_blank"
+            class="border-2 border-accent text-accent px-8 py-3 rounded-full font-bold uppercase tracking-wider hover:bg-accent hover:text-brand transition-all">GitHub</a>
+          <a href="https://www.linkedin.com/in/bipladip-saha/" target="_blank"
+            class="border-2 border-accent text-accent px-8 py-3 rounded-full font-bold uppercase tracking-wider hover:bg-accent hover:text-brand transition-all">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-brand p-10">
+    <div class="max-w-screen-xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+      <div>
+        <h2 class="text-accent font-serif font-black text-xl italic">BIPLADIP SAHA</h2>
+        <p class="text-stone-400 text-xs uppercase tracking-widest mt-1">Kolkata, West Bengal</p>
+      </div>
+      <p class="text-stone-500 text-xs uppercase tracking-widest">© 2026 — Designed & Built with passion</p>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll-triggered animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.style.opacity = '1'; e.target.style.transform = 'translateY(0)'; } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('section > div, section > .grid, .bg-white, .bg-brand').forEach(el => {
+      el.style.opacity = '0'; el.style.transform = 'translateY(30px)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      observer.observe(el);
+    });
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => { e.preventDefault(); document.querySelector(a.getAttribute('href'))?.scrollIntoView({ behavior: 'smooth' }); });
+    });
+  </script>
+</body>
+
+</html>
